@@ -5,7 +5,7 @@ Kaynak: [ncase/neurons](https://github.com/ncase/neurons), commit `1051f60` (20.
 ## 23 Kasım 2026
 
 ### Altyazı
-- Varsayılan altyazı dili Türkçe yapıldı. `scripts/captions.js` yalnızca Türkçe ve İngilizce altyazıyı içeriyor; diğer otuz dil ve çevirmen listesi kaldırıldı, özgün sayfaya bağlantı verildi.
+- Varsayılan altyazı dili Türkçe yapıldı. `scripts/captions.js` yalnızca Türkçe ve İngilizce altyazıyı içeriyor. Diğer otuz dil ve çevirmen listesi kaldırıldı, özgün sayfaya bağlantı verildi.
 - Türkçe altyazıda 22 satır düzeltildi. Anlam düzeltmeleri:
   - `fear3`: "of being close to people" karşılığı "insanlara kapalı olmaktan" idi, "insanlara yakın olmaktan" yapıldı.
   - `anti0`: bozuk cümle "öğrendiğimizi de şöyle unutuyoruz" yapıldı.
@@ -23,6 +23,8 @@ Kaynak: [ncase/neurons](https://github.com/ncase/neurons), commit `1051f60` (20.
 - Oynatıcının altındaki açıklama Türkçeye çevrildi ve kısaltıldı. Çıkarılanlar: altyazı çevirme yönergesi ve e-posta adresi, Twitter'dan soru çağrısı, paylaşım düğmeleri (biri kapanmış Google+), Amazon bağlantısı, müzik indirme satırı.
 - "Uyarlayanın notu" eklendi: modelin basitleştirme olduğu, sönmenin silme değil yeni (baskılayıcı) öğrenme olduğu ve maruz bırakmanın uzman eşliğinde planlandığı. Kaynak PubMed'den doğrulandı: Craske ve ark., Behav Res Ther 2014;58:10-23, doi:10.1016/j.brat.2014.04.006.
 - `.nojekyll` eklendi.
+- Sayfa yazı tipinin (Raleway) karakter aralığına Türkçe harfler (ğ, ş, İ) eklendi. Yazı tipi dosyasında bulunan bu harfler stil tanımında dışarıda bırakılmıştı.
+- Sayfa 960 piksel sabit genişliktedir, telefon ekranına uyarlanmadı.
 
 ### Değişmeyenler
 - Anlatıcı sesi İngilizcedir; Türkçe seslendirme yapılmadı.
