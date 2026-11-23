@@ -110,7 +110,7 @@ volumeSlider.oninput = function(){
 
 // Icon
 var captionsIcon = document.getElementById("control_captions");
-var _lastLanguage = "en";
+var _lastLanguage = "tr";
 captionsIcon.onclick = function(){
 	if(CAPTION_LANGUAGE==""){
 		CAPTION_LANGUAGE = _lastLanguage;
@@ -131,7 +131,7 @@ var captionsSelect = document.getElementById("control_captions_select");
 // Populate List. Also, the default option.
 var languageList = [{
 	value: "",
-	label: "None"
+	label: "Kapalı"
 }];
 for(var languageID in window.Captions){
 	var language = Captions[languageID];

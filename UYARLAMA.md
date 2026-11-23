@@ -1,0 +1,34 @@
+# Uyarlama kaydı
+
+Kaynak: [ncase/neurons](https://github.com/ncase/neurons), commit `1051f60` (20.04.2022), CC0 1.0. Türkçe altyazı: ciun (özgün depodaki `scripts/captions.js`).
+
+## 23 Kasım 2026
+
+### Altyazı
+- Varsayılan altyazı dili Türkçe yapıldı. `scripts/captions.js` yalnızca Türkçe ve İngilizce altyazıyı içeriyor; diğer otuz dil ve çevirmen listesi kaldırıldı, özgün sayfaya bağlantı verildi.
+- Türkçe altyazıda 22 satır düzeltildi. Anlam düzeltmeleri:
+  - `fear3`: "of being close to people" karşılığı "insanlara kapalı olmaktan" idi, "insanlara yakın olmaktan" yapıldı.
+  - `anti0`: bozuk cümle "öğrendiğimizi de şöyle unutuyoruz" yapıldı.
+  - `anti10`: dilbilgisi düzeltildi.
+  - `ther11`: "maruz kalma terapisi" yerine "maruz bırakma terapisi".
+  - `ther12`-`ther13`: cümle sırası sesle eşleşecek biçimde yeniden kuruldu; "specific phobias" için "özgül fobiler".
+  - `anti1`: "Zıt Hebb Öğrenmesi" yerine "Anti-Hebb Öğrenmesi".
+  - `extra2`-`extra3`: "Şartlanmış bir korku", "Korku söndü".
+  - `cred10`: "sistemik önyargı".
+  - `fear2`: "fiyasko" yerine "başarısız biri".
+- Yazım düzeltmeleri: düşünceler, HER ŞEY, müsaade, nöronların, bir, ikinciyi, bağlantısı, hâlâ, tüm; Hebb sözlerinde "ateşlenen".
+- Altyazı menüsünde "None" seçeneği "Kapalı" yapıldı.
+
+### Sayfa
+- Oynatıcının altındaki açıklama Türkçeye çevrildi ve kısaltıldı. Çıkarılanlar: altyazı çevirme yönergesi ve e-posta adresi, Twitter'dan soru çağrısı, paylaşım düğmeleri (biri kapanmış Google+), Amazon bağlantısı, müzik indirme satırı.
+- "Uyarlayanın notu" eklendi: modelin basitleştirme olduğu, sönmenin silme değil yeni (baskılayıcı) öğrenme olduğu ve maruz bırakmanın uzman eşliğinde planlandığı. Kaynak PubMed'den doğrulandı: Craske ve ark., Behav Res Ther 2014;58:10-23, doi:10.1016/j.brat.2014.04.006.
+- `.nojekyll` eklendi.
+
+### Değişmeyenler
+- Anlatıcı sesi İngilizcedir; Türkçe seslendirme yapılmadı.
+- Oynatıcı içindeki iki yönerge görseli (Hebb ve anti-Hebb kuralı) İngilizce yazı içerir, çevrilmedi.
+- Müzik (Phyrnna, CC BY) ve tıklama sesi (CC0) değişmedi.
+
+### Doğrulanmayanlar
+- Türkçe altyazının ses zamanlamasına uyumu yalnızca birkaç bölümde denetlendi.
+- Açıklamadaki dış bağlantıların (cbtsanfrancisco.com, blog.ncase.me) açılıp açılmadığı denetlenmedi.

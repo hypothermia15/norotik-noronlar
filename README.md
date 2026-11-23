@@ -1,66 +1,25 @@
-All code and art is dedicated to the public domain via
-[CC0](http://creativecommons.org/publicdomain/zero/1.0/),
-with the exception of a few external libraries and audio stuff I didn't make.
+# Nevrotik Nöronlar
 
----
+Nöronlar, öğrenme ve kaygı üzerine sesli, etkileşimli bir anlatım. Nicky Case'in [Neurotic Neurons](https://ncase.me/neurons/) (2015) çalışmasının Türkçe altyazılı uyarlaması.
 
-**Thank you to my Patreon supporters for making this possible!**
+**Canlı sayfa:** https://hypothermia15.github.io/norotik-noronlar/
 
-* Aimee Jarboe
-* Ben Lin
-* Ben Severs
-* Cai W
-* Carl Muckenhoupt
-* Carolyn VanEseltine
-* Charlie McIlwain
-* Charlie Stigler
-* Cort Stratton
-* Darri Arnarson
-* Dee
-* Delrian
-* Dylan Field
-* Fahrstuhl
-* George 
-* Glen Ivey
-* @GuiAmbros
-* Henry Segerman
-* Jacques Frechet
-* Juan Luis
-* Nick
-* Nicole Aptekar
-* Paul Woolcock
-* Piotr Migdał
-* Rachel Nabors
-* Rami Markus Maunula
-* //Richard
-* Rob Napier
-* Sam Anderson
-* springulum
-* Squinky
-* Tailszefox
-* Ted Hahn
-* Vanessa Shen
-* Xander MeowMix C
-* Xavier Gaeta
+- Yapan: [Nicky Case](https://ncase.me/)
+- Müzik: [Phyrnna](https://phyrnna.bandcamp.com/) (CC BY)
+- Türkçe altyazı: ciun
+- Uyarlama: Doç. Dr. Miraç Barış Usta (Kasım 2026)
 
----
+Anlatıcının sesi İngilizcedir, altyazılar Türkçe açılır. Özgün çalışma [ncase/neurons](https://github.com/ncase/neurons) deposundadır. Yapılan değişiklikler [UYARLAMA.md](UYARLAMA.md) dosyasında yazılıdır.
 
-**Narcissistically Keeping A List Of When This Got Written Up In Press:**
+Anlatım eğitim amaçlı bir basitleştirmedir ve muayenenin yerini tutmaz. Sayfadaki "Uyarlayanın notu" bölümüne bakınız.
 
-Sep 22, 2015: [Mental Floss](http://mentalfloss.com/article/68880/interactive-game-shows-what-your-brain-looks-when-youre-anxious)    
-Sep 23, 2015: [FlowingData](https://flowingdata.com/2015/09/24/interactive-explanation-for-how-neurons-work/)   
-Sep 25, 2015: [KillScreen](http://killscreendaily.com/articles/your-brain-anxiety-interactive-explanation-nicky-case/)    
-Sep 25, 2015: [FastCompany](http://www.fastcodesign.com/3051494/infographic-of-the-day/learn-how-neurons-work-through-an-autobiographical-interactive-story)    
-Oct 13, 2015: [BoingBoing](http://boingboing.net/2015/10/13/neurotic-neurons-nicky-case.html)    
+## Lisans
 
-Maybe I need to learn to actually do the boring stuff that comes *after* a project is "complete",
-the press, the maintenance, the aftercare, y'know? And not just ditch my past projects in a jiffy
-like I'm running away from myself.
+Kod ve çizimler [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır ([LICENSE](LICENSE)). Dış kitaplıklar ve aşağıdaki sesler kendi lisanslarına tabidir. Bu uyarlamadaki değişiklikler CC0 ile paylaşılır.
 
-Nov 11, 2015: [iQ Intel](http://iq.intel.com/video-games-and-mental-illness-combat-stigma/)
+## Ses kaynakları
 
----
+Özgün README'den:
 
-**Audio Credits:**    
-Original music by [Phyrnna](https://phyrnna.bandcamp.com/) (CC-BY)    
-[Neuron Clicky-Clicky Sound](http://freesound.org/people/BMacZero/sounds/94132/) (CC0)
+- Müzik: [Phyrnna](https://phyrnna.bandcamp.com/) (CC BY, atıf zorunlu)
+- [Neuron Clicky-Clicky Sound](http://freesound.org/people/BMacZero/sounds/94132/) (CC0)
