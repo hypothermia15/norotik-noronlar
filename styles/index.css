@@ -23,43 +23,157 @@
   unicode-range: U+0000-00FF, U+011E-011F, U+0130-0131, U+015E-015F, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215, U+E0FF, U+EFFD, U+F000;
 }
 
-body {
+:root {
+	--yazi-olcek: 1;
+}
+
+html, body {
 	margin: 0;
+	padding: 0;
 	background: #111;
+	overflow-x: clip;
 }
 
-iframe{
-	display:block;
-	margin: 50px auto 0 auto;
-	border: 1px solid #333;
+.ust-cubuk {
+	position: sticky;
+	top: 0;
+	z-index: 50;
+	background: rgba(17, 17, 17, 0.94);
+	border-bottom: 1px solid #2b2b2b;
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	font-size: 13px;
 }
 
-.info{
+.ust-cubuk-ic {
+	box-sizing: border-box;
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 8px 14px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+}
+
+.ust-link, .ust-btn {
+	display: inline-flex;
+	align-items: center;
+	height: 30px;
+	padding: 0 11px;
+	border-radius: 999px;
+	font-size: 12.5px;
+	font-weight: 600;
+	text-decoration: none;
+	color: #ececec;
+	background: #232323;
+	border: 1px solid #3a3a3a;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.ust-link:hover, .ust-btn:hover {
+	color: #fff;
+	border-color: #ff7676;
+}
+
+.ust-btn.aktif {
+	border-color: #ff7676;
+	color: #ffb2b2;
+}
+
+.ust-baslik {
+	color: #b8b8b8;
+	font-size: 12.5px;
+	font-weight: 600;
+	letter-spacing: 0.03em;
 	overflow: hidden;
-
-	background: #333;
-	margin: 0px auto 50px auto;
-	padding: 50px;
-	width:860px;
-	color:#fff;
-
-	font-size: 20px;
-	font-family: 'Raleway', Helvetica, Arial, sans-serif;
-	font-weight: 100;
-
-	line-height: 1.4em;
+	text-overflow: ellipsis;
+	white-space: nowrap;
 }
-.info .title{
-	font-size:41px;
-	line-height: 1.0em;
+
+.sahne-dis {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 984px;
+	margin: 26px auto 0;
+	padding: 0 12px;
 }
-.info .subtitle{
-	font-size:30px;
+
+.sahne-kutu {
+	position: relative;
+	width: 960px;
+	height: 540px;
+	max-width: 100%;
+	margin: 0 auto;
+	overflow: hidden;
+	border: 1px solid #333;
+	background: #000;
+	box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
 }
-#description{
-	width:640px;
-	float:left;
-	text-align: justify;
+
+.sahne-kutu iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 960px;
+	height: 540px;
+	margin: 0;
+	border: 0;
+	display: block;
+	transform-origin: 0 0;
+}
+
+.mobil-ipucu {
+	display: none;
+	margin: 10px auto 0;
+	text-align: center;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	font-size: 12.5px;
+	color: #a8a8a8;
+	line-height: 1.4;
+}
+
+.info {
+	box-sizing: border-box;
+	overflow: hidden;
+	background: #242424;
+	border: 1px solid #353535;
+	border-top: 0;
+	margin: 0 auto 48px auto;
+	padding: clamp(20px, 4.5vw, 48px);
+	width: min(960px, calc(100% - 24px));
+	color: #f0f0f0;
+	font-size: calc(18px * var(--yazi-olcek));
+	font-family: 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+	font-weight: 400;
+	line-height: 1.62;
+}
+.info .title {
+	display: block;
+	font-size: clamp(24px, 4.8vw, 40px);
+	line-height: 1.12;
+	letter-spacing: -0.01em;
+	color: #ffffff;
+}
+.info .subtitle {
+	display: block;
+	font-size: clamp(20px, 3.6vw, 28px);
+	line-height: 1.25;
+	color: #ffffff;
+}
+.info ol {
+	padding-left: 1.35em;
+	margin: 0.9em 0 1em;
+}
+.info li {
+	margin-bottom: 0.65em;
+}
+#description {
+	width: 100%;
+	float: none;
+	text-align: left;
 }
 #sharing{
 	width: 180px;
@@ -70,7 +184,7 @@ iframe{
 	margin: 0px auto 0px auto;
 }
 a{
-	color: #dd3838;
+	color: #ff7676;
 	font-weight: 500;
 	-webkit-transition: color 0.2s;
 	-moz-transition: color 0.2s;
@@ -78,7 +192,24 @@ a{
     transition: color 0.2s;
 }
 a:hover{
-	color: #ff4949;
+	color: #ffa6a6;
+}
+
+@media (max-width: 720px) {
+	.sahne-dis {
+		margin-top: 14px;
+		padding: 0 8px;
+	}
+	.mobil-ipucu {
+		display: block;
+	}
+	.info {
+		width: calc(100% - 16px);
+		margin-top: 12px;
+		border-top: 1px solid #353535;
+		border-radius: 10px;
+		font-size: calc(16px * var(--yazi-olcek));
+	}
 }
 
 #sharing{

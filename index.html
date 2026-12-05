@@ -1,11 +1,13 @@
-<!doctype>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 
 	<!-- Meta -->
 	<title>Nevrotik Nöronlar</title>
-	<meta content="text/html;charset=utf-8" http-equiv="Content-Type">
-	<meta content="utf-8" http-equiv="encoding">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="theme-color" content="#111111">
+	<meta name="description" content="Nöronlar ve kaygı üzerine etkileşimli bir anlatım.">
 	<link rel="icon" type="image/png" href="favicon.png">
 
 	<!-- Schema.org markup for Google+ -->
@@ -27,6 +29,7 @@
 	<meta property="og:url" content="https://hypothermia15.github.io/norotik-noronlar/">
 	<meta property="og:image" content="https://hypothermia15.github.io/norotik-noronlar/social/thumbnail.png">
 	<meta property="og:description" content="Nöronlar ve kaygı üzerine etkileşimli bir anlatım.">
+	<meta property="og:locale" content="tr_TR">
 
 	<!-- Styles -->
 	<link rel="stylesheet" type="text/css" href="styles/index.css">
@@ -34,8 +37,21 @@
 </head>
 <body>
 
+	<nav class="ust-cubuk" aria-label="Sayfa araçları">
+		<div class="ust-cubuk-ic">
+			<a class="ust-link" href="https://miracbarisusta.com/rehberler/">← Rehberler</a>
+			<span class="ust-baslik">Nevrotik Nöronlar</span>
+			<button type="button" id="yazi-olcek-btn" class="ust-btn" title="Açıklama yazı boyutunu değiştir">Aa 100%</button>
+		</div>
+	</nav>
+
 	<!-- Etkileşimli anlatım -->
-	<iframe src="interactive.html" width="960" height="540" scrolling="no" title="Nevrotik Nöronlar etkileşimli anlatım"></iframe>
+	<div id="sahne-dis" class="sahne-dis">
+		<div id="sahne-kutu" class="sahne-kutu">
+			<iframe id="noron-frame" src="interactive.html" width="960" height="540" scrolling="no" title="Nevrotik Nöronlar etkileşimli anlatım"></iframe>
+		</div>
+		<p class="mobil-ipucu">İpucu: Küçük ekranda etkileşimli alanı daha rahat görmek için telefonu yatay çevirebilirsiniz.</p>
+	</div>
 
 	<div class="info">
 
@@ -119,5 +135,6 @@
 
 	</div>
 
+	<script src="scripts/responsive-wrap.js" defer></script>
 </body>
 </html>
