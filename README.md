@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/norotik-noronlar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Nevrotik Nöronlar
 
 Nöronlar, öğrenme ve kaygı üzerine sesli, etkileşimli bir anlatım. Nicky Case'in [Neurotic Neurons](https://ncase.me/neurons/) (2015) çalışmasının Türkçe altyazılı uyarlaması.
