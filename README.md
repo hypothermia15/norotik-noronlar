@@ -18,7 +18,7 @@ Anlatım eğitim amaçlı bir basitleştirmedir ve muayenenin yerini tutmaz. Say
 
 ## Lisans
 
-Kod ve çizimler [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır ([LICENSE](LICENSE)). Dış kitaplıklar ve aşağıdaki sesler kendi lisanslarına tabidir. Bu uyarlamadaki değişiklikler CC0 ile paylaşılır.
+Özgün İngilizce kod ve çizimler [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır; Türkçe çeviri ve 2026 uyarlama eklemeleri © Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE](LICENSE)). Dış kitaplıklar ve aşağıdaki sesler kendi lisanslarına tabidir.
 
 ## Ses kaynakları
 
