@@ -7,6 +7,8 @@ Nöronlar, öğrenme ve kaygı üzerine sesli, etkileşimli bir anlatım. Nicky 
 
 **Canlı sayfa:** https://hypothermia15.github.io/norotik-noronlar/
 
+[![Nevrotik Nöronlar Önizleme](og-image.jpg)](https://hypothermia15.github.io/norotik-noronlar/)
+
 - Yapan: [Nicky Case](https://ncase.me/)
 - Müzik: [Phyrnna](https://phyrnna.bandcamp.com/) (CC BY)
 - Türkçe altyazı: ciun
