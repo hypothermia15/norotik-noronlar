@@ -39,3 +39,4 @@ Kaynak: [ncase/neurons](https://github.com/ncase/neurons), commit `1051f60` (20.
 
 - **Çevrimdışı PWA & Erişilebilirlik:** `manifest.webmanifest`, `sw.js`, `role="main"` ve `CITATION.cff` eklendi.
 - **Gelişimsel ve Translasyonel Kanıt Kaynakları:** Uyarlayanın notuna ve `README.md` dosyasına 4 ek doğrulanmış DOI (`10.1146/annurev.neuro.23.1.155`, `10.1146/annurev.psych.121208.131631`, `10.1523/jneurosci.3446-12.2013`, `10.1038/nrn3945`) eklendi.
+- **Giriş Pusulası ve Mobil Dokunma Alanı:** Üst çubuğun altına *"Bu ne · Kimin için · Nasıl kullanılır ve sınırlar"* özeti ile `Kanıt Notu (5 DOI)` kısayolu ve `≥ 42px` mobil düğme yüksekliği eklendi.
