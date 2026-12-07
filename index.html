@@ -37,19 +37,20 @@
 
   <meta name="robots" content="index, follow, noai, noimageai">
   <meta name="tdm-reservation" content="1">
+  <link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
 
 	<nav class="ust-cubuk" aria-label="Sayfa araçları">
 		<div class="ust-cubuk-ic">
-			<a class="ust-link" href="https://miracbarisusta.com/rehberler/">← Rehberler</a>
+			<a class="ust-link" href="https://github.com/hypothermia15#rehberler">← Rehberler</a>
 			<span class="ust-baslik">Nevrotik Nöronlar</span>
 			<button type="button" id="yazi-olcek-btn" class="ust-btn" title="Açıklama yazı boyutunu değiştir">Aa 100%</button>
 		</div>
 	</nav>
 
 	<!-- Etkileşimli anlatım -->
-	<div id="sahne-dis" class="sahne-dis">
+	<div id="sahne-dis" class="sahne-dis" role="main">
 		<div id="sahne-kutu" class="sahne-kutu">
 			<iframe id="noron-frame" src="interactive.html" width="960" height="540" scrolling="no" title="Nevrotik Nöronlar etkileşimli anlatım"></iframe>
 		</div>
@@ -105,7 +106,8 @@
 			</ol>
 			<span style="font-size:0.8em">
 			Kaynak: Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: an inhibitory learning approach. <i>Behav Res Ther</i>. 2014;58:10-23.
-			<a href="https://doi.org/10.1016/j.brat.2014.04.006" target="_blank" rel="noopener">doi:10.1016/j.brat.2014.04.006</a> (PubMed kaydı: 24864005)
+			<a href="https://doi.org/10.1016/j.brat.2014.04.006" target="_blank" rel="noopener">doi:10.1016/j.brat.2014.04.006</a><br>
+			Ek nörobiyoloji ve gelişimsel devre kaynakları: LeDoux JE (2000, <a href="https://doi.org/10.1146/annurev.neuro.23.1.155" target="_blank" rel="noopener">doi:10.1146/annurev.neuro.23.1.155</a>) · Milad MR &amp; Quirk GJ (2012, <a href="https://doi.org/10.1146/annurev.psych.121208.131631" target="_blank" rel="noopener">doi:10.1146/annurev.psych.121208.131631</a>) · Gee DG ve ark. (2013, <a href="https://doi.org/10.1523/jneurosci.3446-12.2013" target="_blank" rel="noopener">doi:10.1523/jneurosci.3446-12.2013</a>) · Tovote P, Fadok JP &amp; Lüthi A (2015, <a href="https://doi.org/10.1038/nrn3945" target="_blank" rel="noopener">doi:10.1038/nrn3945</a>)
 			</span>
 
 			<br><br><br>
@@ -140,5 +142,6 @@
 
 	<script src="scripts/responsive-wrap.js" defer></script>
   <script src="telif-koruma.js" data-telif-mod="tam" data-telif-sahip="Doç. Dr. Miraç Barış Usta" defer></script>
+  <script>if("serviceWorker"in navigator&&location.protocol.startsWith("http")){window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js").catch(function(){});});}</script>
 </body>
 </html>
