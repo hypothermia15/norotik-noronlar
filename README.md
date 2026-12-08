@@ -19,10 +19,11 @@ Hebb plastisitesi, korku koşullanması, kaçınma döngüsü ve sönme öğrenm
 ## Doğrulanmış Bilimsel Kaynaklar (DOI)
 
 1. LeDoux JE. Emotion circuits in the brain. *Annu Rev Neurosci*. 2000;23:155-184. [doi:10.1146/annurev.neuro.23.1.155](https://doi.org/10.1146/annurev.neuro.23.1.155)
-2. Milad MR, Quirk GJ. Fear extinction as a model for translational neuroscience: ten years of progress. *Annu Rev Psychol*. 2012;63:129-151. [doi:10.1146/annurev.psych.121208.131631](https://doi.org/10.1146/annurev.psych.121208.131631)
-3. Gee DG, Humphreys KL, Flannery J, ve ark. A developmental shift from positive to negative connectivity in human amygdala-prefrontal circuitry. *J Neurosci*. 2013;33(10):4584-4593. [doi:10.1523/jneurosci.3446-12.2013](https://doi.org/10.1523/jneurosci.3446-12.2013)
-4. Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: an inhibitory learning approach. *Behav Res Ther*. 2014;58:10-23. [doi:10.1016/j.brat.2014.04.006](https://doi.org/10.1016/j.brat.2014.04.006)
-5. Tovote P, Fadok JP, Lüthi A. Neuronal circuits for fear and anxiety. *Nat Rev Neurosci*. 2015;16(6):317-331. [doi:10.1038/nrn3945](https://doi.org/10.1038/nrn3945)
+2. Bouton ME, Westbrook RF, Corcoran KA, Maren S. Contextual and temporal modulation of extinction: behavioral and biological mechanisms. *Biol Psychiatry*. 2006;60(4):352-360. [doi:10.1016/j.biopsych.2005.12.015](https://doi.org/10.1016/j.biopsych.2005.12.015)
+3. Milad MR, Quirk GJ. Fear extinction as a model for translational neuroscience: ten years of progress. *Annu Rev Psychol*. 2012;63:129-151. [doi:10.1146/annurev.psych.121208.131631](https://doi.org/10.1146/annurev.psych.121208.131631)
+4. Gee DG, Humphreys KL, Flannery J, ve ark. A developmental shift from positive to negative connectivity in human amygdala-prefrontal circuitry. *J Neurosci*. 2013;33(10):4584-4593. [doi:10.1523/jneurosci.3446-12.2013](https://doi.org/10.1523/jneurosci.3446-12.2013)
+5. Craske MG, Treanor M, Conway CC, Zbozinek T, Vervliet B. Maximizing exposure therapy: an inhibitory learning approach. *Behav Res Ther*. 2014;58:10-23. [doi:10.1016/j.brat.2014.04.006](https://doi.org/10.1016/j.brat.2014.04.006)
+6. Tovote P, Fadok JP, Lüthi A. Neuronal circuits for fear and anxiety. *Nat Rev Neurosci*. 2015;16(6):317-331. [doi:10.1038/nrn3945](https://doi.org/10.1038/nrn3945)
 
 ## Lisans
 
