@@ -3,7 +3,7 @@
 
 # Nevrotik Nöronlar (Türkçe Eğitim Uyarlaması)
 
-[![Nevrotik Nöronlar](og-image.jpg)](https://hypothermia15.github.io/norotik-noronlar/)
+[![Nevrotik Nöronlar](og-image.png)](https://hypothermia15.github.io/norotik-noronlar/)
 
 Hebb plastisitesi, korku koşullanması, kaçınma döngüsü ve sönme öğrenmesi (maruz bırakma) üzerine sesli ve etkileşimli nörobilim anlatısı. Nicky Case'in [*Neurotic Neurons*](https://ncase.me/neurons/) (2015, CC0 1.0 kamu malı) çalışmasının Türkçe altyazılı ve klinik kanıt notlu uyarlamasıdır.
 
