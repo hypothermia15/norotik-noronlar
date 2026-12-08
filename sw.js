@@ -1,10 +1,11 @@
 'use strict';
-const CACHE = 'norotik-noronlar-v3';
+const CACHE = 'norotik-noronlar-v4';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./favicon.png",
+  "./assets/img/kapak-levha.jpg",
   "./interactive.html",
   "./styles/index.css",
   "./scripts/responsive-wrap.js"
