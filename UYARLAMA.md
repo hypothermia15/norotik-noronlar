@@ -44,3 +44,8 @@ Kaynak: [ncase/neurons](https://github.com/ncase/neurons), commit `1051f60` (20.
 ## 8 Aralık 2026 Görsel Güncellemesi
 
 - Özgün etkileşimli sahneye dokunulmadan uyarlayanın üst giriş pusulasına (`assets/img/kapak-levha.jpg`) ve Open Graph kartına (`og-image.png`) Hebb öğrenmesi ve ketleyici sinaptik yeniden bağlanmayı betimleyen editoryal kapak levhası eklendi.
+
+### 11 Aralık 2026 — Ruhsal Gelişim Atlası Bilimsel Eki ve GitHub Pro Yönetişimi
+- Özgün etkileşimli deneyime dokunmadan izole `atlas-bilim.css`, `atlas-veri.js` ve `atlas-bilim.js` modülü eklendi.
+- Açık / Sepya / Koyu okuma temaları, `A− / Aa / A+` yazı ölçeği, `/` ve `Ctrl+K` anlık arama, 5 gelişimsel/nörobiyolojik derinlik kartı, 3 kurgusal ÇRS eğitim vakası ve **17 PubMed/Crossref doğrulamalı DOI** kütüphanesi bütünleştirildi.
+- `.github/CODEOWNERS`, `.github/copilot-instructions.md` ve otomatik bütünlük doğrulama CI akışı (`.github/workflows/dogrulama.yml`) eklendi.
