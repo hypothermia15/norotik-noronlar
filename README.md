@@ -7,7 +7,7 @@
 
 Hebb plastisitesi, korku koşullanması, kaçınma döngüsü ve sönme öğrenmesi (maruz bırakma) üzerine sesli ve etkileşimli nörobilim anlatısı. Nicky Case'in [*Neurotic Neurons*](https://ncase.me/neurons/) (2015, CC0 1.0 kamu malı) çalışmasının Türkçe altyazılı ve klinik kanıt notlu uyarlamasıdır.
 
-- **Canlı sayfa:** https://hypothermia15.github.io/norotik-noronlar/
+- **Canlı sayfa:** https://miracbarisusta.com/norotik-noronlar/ (GitHub Pages'te en güncel sürüm: https://hypothermia15.github.io/norotik-noronlar/)
 - **Özgün yazar ve depo:** Nicky Case — [ncase/neurons](https://github.com/ncase/neurons) (CC0 1.0) · Türkçe altyazı: ciun
 - **Uyarlama:** Doç. Dr. Miraç Barış Usta · Değişiklik kaydı: [UYARLAMA.md](UYARLAMA.md) · Atıf: [CITATION.cff](CITATION.cff)
 
