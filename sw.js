@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'norotik-noronlar-v6';
+const CACHE = 'norotik-noronlar-v7';
 const CORE = [
   "./",
   "./index.html",
