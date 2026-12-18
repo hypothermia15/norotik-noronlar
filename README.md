@@ -1,5 +1,5 @@
 > [!TIP]
-> **Sitede:** [miracbarisusta.com/norotik-noronlar](https://miracbarisusta.com/norotik-noronlar/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/norotik-noronlar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/norotik-noronlar](https://miracbarisusta.com/norotik-noronlar/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/norotik-noronlar/) · **Tüm 30 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Nevrotik Nöronlar (Türkçe Eğitim Uyarlaması)
 
