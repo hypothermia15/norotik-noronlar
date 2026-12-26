@@ -27,4 +27,4 @@ Hebb plastisitesi, korku koşullanması, kaçınma döngüsü ve sönme öğrenm
 
 ## Lisans
 
-Özgün eser CC0 1.0 kamu malıdır; Türkçe uyarlama ekleri için bkz. [LICENSE](LICENSE) ve [UYARLAMA.md](UYARLAMA.md).
+Özgün eser CC0 1.0 kamu malıdır (üst lisans: [LICENSE](LICENSE)); Türkçe uyarlamanın telif bildirimi [NOTICE.md](NOTICE.md), değişiklik dökümü [UYARLAMA.md](UYARLAMA.md) dosyasındadır.
